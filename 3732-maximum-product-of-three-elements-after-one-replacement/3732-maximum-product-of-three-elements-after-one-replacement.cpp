@@ -11,6 +11,6 @@ public:
                 b = x;
             }
         }
-        return a * b * 100'000;
+        return a * b * 100000;
     }
 };
